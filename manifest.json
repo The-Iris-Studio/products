@@ -3,12 +3,18 @@
     {
       "id": "wrong-key",
       "name": "Не та лапиша: последний котмит",
-      "manifest_url": "https://drive.google.com/file/d/158u3u3UphIVQKwc8beGkf8wkqp94bUxv/view?usp=drive_link"
+      "manifest_url": {
+        "github": "https://github.com/The-Iris-Studio/products/blob/main/wrong_key/wrong_key.json",
+        "google_drive": "https://drive.google.com/file/d/158u3u3UphIVQKwc8beGkf8wkqp94bUxv/view?usp=drive_link"
+      }
     },
     {
       "id": "obrazec9",
       "name": "Образец №9",
-      "manifest_url": "https://drive.google.com/file/d/1YUoC0OzyP4qQjfCxoN80OLI3KZAotP16/view?usp=drive_link"
+      "manifest_url": {
+        "google_drive": "https://drive.google.com/file/d/1YUoC0OzyP4qQjfCxoN80OLI3KZAotP16/view?usp=drive_link",
+        "github": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/obrazec9_manifest.json"
+      }
     }
   ]
 }

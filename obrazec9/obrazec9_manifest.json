@@ -3,13 +3,13 @@
     "id": "obrazec9",
     "name": "Образец №9",
     "version": "1.6.0",
-    "archive_url": "https://drive.google.com/file/d/1-pVD2uMTrvbMkEGTw8y250Z4QdWva8QH/view?usp=drive_link",
+    "archive_url": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/obrazec9.zip",
     "executable": "Obrazec_9_beta4.exe",
-    "news_url": "https://drive.google.com/file/d/1LslMRO4HsN3cPQYvMVRRqt9UzgJj-Cq6/view?usp=drive_link",
-    "icon_url": "https://drive.google.com/file/d/1_fNRKkKkMfKVZRDSL9dfWGXPBQuqyCEI/view?usp=drive_link",
+    "news_url": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/news.json",
+    "icon_url": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/icon.png",
     "background": {
       "type": "image",
-      "url": "https://drive.google.com/file/d/17EgzgdsfU0HnBFAjBG6-Pumwf_liH99p/view?usp=drive_link"
+      "url": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/background.png"
     }
   }
 }
