@@ -3,7 +3,7 @@
         "id": "vow",
         "name": "Обет",
         "version": "1.0.0",
-        "archive_url": "",
+        "archive_url": "https://github.com/The-Iris-Studio/products/raw/refs/heads/main/vow/vow.zip",
         "executable": "Vow.exe",
         "news_url": "",
         "icon_url": "https://github.com/The-Iris-Studio/products/blob/main/vow/icon.png",
