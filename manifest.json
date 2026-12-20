@@ -15,12 +15,12 @@
         "google_drive": "https://drive.google.com/file/d/1YUoC0OzyP4qQjfCxoN80OLI3KZAotP16/view?usp=drive_link",
         "github": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/obrazec9_manifest.json"
       }
-    }
+    },
     {
       "id": "vow",
       "name": "Обет",
       "manifest_url": {
-        "github": "https://github.com/The-Iris-Studio/products/blob/main/vow/vow_manifest.json"
+        "github": "https://raw.githubusercontent.com/The-Iris-Studio/products/main/vow/vow_manifest.json"
       }
     }
   ]
