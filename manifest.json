@@ -16,5 +16,12 @@
         "github": "https://github.com/The-Iris-Studio/products/blob/main/obrazec9/obrazec9_manifest.json"
       }
     }
+    {
+      "id": "vow",
+      "name": "Обет",
+      "manifest_url": {
+        "github": "https://github.com/The-Iris-Studio/products/blob/main/vow/vow_manifest.json"
+      }
+    }
   ]
 }
